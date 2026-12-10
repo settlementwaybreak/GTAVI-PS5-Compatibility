@@ -1,7 +1,7 @@
 # GTAVI PS5 Compatibility
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/GTAVI-PS5-Compatibility)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/GTAVI-PS5-Compatibility)
+> #### Archive Раsswоrd: `2026`
 
 
 A compatibility toolkit that verifies and optimizes your PC setup for running GTA VI content on PS5-linked systems.
